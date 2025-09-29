@@ -1,0 +1,356 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav ul li {
+    display: inline;
+    list-style: none;
+    padding: 0 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 25px;
+}
+
+.hamburger {
+    display: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.blog {
+    border-bottom: 1px solid black;
+}
+
+h2 {
+    padding-left: 30px;
+}
+
+.img1 {
+    display: flex;
+    justify-content: center;
+    height: 533px;
+    width: 854px;
+    margin: 30px auto;
+}
+
+.p-1 {
+    width: 1250px;
+    height: 162px;
+    text-align: center;
+    margin: 20px auto;
+    font-size: 54px;
+    padding: 10px 300px;
+    font-weight: 700;
+}
+
+.p-2 {
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 660px;
+    height: 68px;
+    margin: auto;
+    word-spacing: 10px;
+    padding: 100px;
+}
+
+.articles {
+    padding: 40px;
+}
+
+main>a>img {
+    padding: 0 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    width: 300px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    text-align: center;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.index {
+    margin-top: 70px;
+    height: 370px;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+.top-line {
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.s-pera {
+    width: 370px;
+    padding: 20px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    text-align: center;
+}
+
+.links p {
+    color: white;
+    padding-left: 40px;
+}
+
+footer {
+    padding-top: 60px;
+    text-align: center;
+}
+
+.hero {
+    margin-bottom: 20px;
+}
+
+.hero img {
+    width: 100%;
+    margin: 0%;
+}
+
+#logos {
+    display: flex;
+    justify-items: start;
+    align-items: center;
+    width: 675px;
+    height: 70px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+#logos>img {
+    display: flex;
+}
+
+#logos>p {
+    font-size: 20px;
+}
+
+.icons {
+    display: flex;
+    margin-left: 200px;
+
+}
+
+.icons>#facebook {
+    padding: 10px 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+.icons>#twitter {
+    padding: 10px 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+.icons > #whatsapp{
+    padding: 10px 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    display: none;
+}   
+
+.text {
+    width: 675px;
+    margin: auto;
+    height: 230px;
+}
+
+.text>p {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.heading {
+    width: 675px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: left;
+}
+
+.heading>h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.monstar {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.monstar-text {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 481px;
+}
+
+.monstar-text>p {
+    text-align: center;
+    font-size: 19px;
+    padding-top: 7px;
+}
+
+.text>ul>li {
+    margin: 20px 20px;
+    font-size: 22px;
+}
+
+.page2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 550px;
+    padding-bottom: 30px;
+}
+
+.page2 .btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 330px;
+    height: 64px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+.page2 .btn .logo-1 {
+    margin-left: 50px;
+}
+
+.page2 .btn .logo-2 {
+    margin-left: 50px;
+}
+
+.page2 .btn-3 {
+    display: none;
+}
+
+.border {
+    border-bottom: 1px dotted black;
+    width: 675px;
+    margin: auto;
+    font-size: 22px;
+    padding-bottom: 40px;
+}
+
+.mask-group {
+    display: flex;
+    margin: auto;
+    width: 640px;
+    padding-top: 40px;
+}
+
+.mask-group>p {
+    font-size: 18px;
+    padding-left: 20px;
+    line-height: 22px;
+}
+
+.border-line {
+    border: 2px solid black;
+    margin-top: 100px;
+}
+
+.cards-heading {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+.container-2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.cards-2 {
+    width: 280px;
+    text-align: center;
+}
+
+.cards-2>p {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+form {
+    width: 640px;
+    height: 313px;
+    border: 1px solid black;
+    border-top: 10px solid black;
+    margin: 100px auto;
+}
+
+form>h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+form>p {
+    text-align: center;
+    max-width: 538px;
+    margin: 10px auto;
+    line-height: 28px;
+    font-size: 22px;
+}
+
+form>input {
+    height: 54px;
+    width: 395px;
+    margin-left: 75px;
+    margin-top: 30px;
+    margin-right: -5px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+form>span {
+    max-width: 139px;
+    height: 54px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    padding: 18px;
+}
+
+

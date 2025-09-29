@@ -1,0 +1,194 @@
+@media only screen and (min-width:320px) and (max-width: 425px) {
+
+    * {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav>ul {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .p-1 {
+        font-size: 35px;
+        font-weight: bold;
+        width: 100%;
+        height: 200px;
+        text-align: center;
+        padding: 0 20px;
+        margin: 20px auto;
+    }
+
+    .p-2 {
+        width: 100%;
+        height: 76px;
+        font-size: 16px;
+        text-align: center;
+        padding: 20px;
+        margin: 0 auto;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    #logos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        margin: 20px auto;
+        gap: 15px;
+    }
+
+    #logos > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .icons {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .icons img {
+    padding: 10px;
+  }
+
+    .icons>#whatsapp {
+        display: block;
+        padding: 15px 50px;
+    }
+
+    .icons>#twitter {
+        padding: 15px 50px;
+    }
+
+    .icons>#facebook {
+        padding: 15px 50px;
+    }
+
+    .text {
+        width: auto;
+        padding: 20px;
+    }
+
+    .text>p {
+        font-size: 16px;
+    }
+
+    .text>ul {
+        display: none;
+    }
+
+    .hidden-text {
+        display: none;
+    }
+
+    .monstar {
+        width: 375px;
+        height: 250px;
+    }
+
+    .monstar-text {
+        width: 335px;
+        height: 71px;
+        font-size: 50px;
+    }
+
+    .page2 {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+        padding-bottom: 30px;
+    }
+
+    .container-2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .page2 {
+        margin-left: 20px;
+        width: 380px;
+        text-align: center;
+    }
+
+    .page2 .btn-3 {
+        display: block;
+        text-align: center;
+    }
+
+    .page2 .logo-3 {
+        padding: 20px;
+    }
+
+    .page2 .btn p {
+        display: none;
+    }
+
+    .border {
+        width: 335px;
+        margin-bottom: 20px;
+    }
+
+    .mask-group {
+        width: 370px;
+    }
+
+    .mask-group>p {
+        width: 270px;
+    }
+
+    .mask-group>img {
+        height: 75px;
+        width: 70px;
+    }
+
+    form {
+        width: 390px;
+    }
+
+    form>h2 {
+        font-size: 29px;
+        width: 249px;
+        text-align: center;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    form>p {
+        font-size: 16px;
+        width: 306px;
+        height: 70px;
+        text-align: center;
+        line-height: 20px;
+        padding-top: 10px;
+    }
+
+    form>input {
+        width: 200px;
+        height: 54px;
+        margin-left: 40px;
+    }
+}
